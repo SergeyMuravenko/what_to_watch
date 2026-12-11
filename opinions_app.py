@@ -7,5 +7,10 @@ app = Flask(__name__)
 def index_view():
     return 'Совсем скоро тут будет случайное мнение о фильме!'
 
+
+def check():
+    print("GOOD")
+    
+
 if __name__ == '__main__':
     app.run()
